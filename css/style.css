@@ -1,0 +1,33 @@
+body {
+  background-color: gainsboro;
+  font-family: system-ui, sans-serif;
+  color: red;
+  margin: 0;
+  text-align: center;
+  alignment-baseline: center;
+}
+
+
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 400px;
+  gap: 1px;
+  margin-left: 250px;
+  justify-content: center;
+  
+}
+
+
+.sqr {
+  width: 30%;
+  aspect-ratio: 1/1;
+  border: 3px solid black;
+  font-size: 64px;
+  text-align: center;
+  
+}
+
+
+
